@@ -1,9 +1,5 @@
 import java.util.ArrayList;
 
-//Compiler wouldn't let me not add a main method
-// So note to future self, make a TestGenericStack file and add the main method below. 
-// Make sure to also test all the things and add empty stuff 
-
 /**
  * Lab: GenericStack
  * 
@@ -77,73 +73,6 @@ public class GenericStack<E> {
     @Override
     public String toString() {
         return "Stack: " + list.toString();
-    }
-    
-    
-
-    // The main method
-    
-    
-    public static void main(String[] args) {
-        // Test with Strings
-        GenericStack<String> stringStack = new GenericStack<>();
-        stringStack.push("Skibidi");
-        stringStack.push("67");
-        stringStack.push("EEEEE");
-        stringStack.push("Fortnite Battlepass");
-        
-        System.out.println("String Stack \n" + stringStack);
-        System.out.println("Peek: " + stringStack.peek());
-        System.out.println("Pop: " + stringStack.pop());
-        System.out.println("Size: " + stringStack.getSize());
-        System.out.println("Empty?: " + stringStack.isEmpty());
-        
-        // empty string
-        GenericStack<String> emptyStrStack = new GenericStack<>();
-        System.out.println("\nEmpty String Stack \n" + emptyStrStack);
-        
-        try{
-          
-          System.out.println("Pop: " + emptyStrStack.pop());
-        } catch(IndexOutOfBoundsException e){
-          System.out.println("That stack is empty! You can't pop from it!");
-        } catch(Exception x){
-          System.out.println("Something went wrong :(");
-        }
-        
-        
-        // Test with Integers
-        GenericStack<Integer> intStack = new GenericStack<>();
-        intStack.push(67);
-        intStack.push(20);
-        intStack.push(30);
-        
-        System.out.println("\nInteger Stack \n" + intStack);
-        System.out.println("Peek: " + intStack.peek());
-        System.out.println("Pop: " + intStack.pop());
-        System.out.println("Size: " + intStack.getSize());
-        
-        // empty string
-        GenericStack<String> emptyStrStack = new GenericStack<>();
-        System.out.println("\nEmpty String Stack \n" + emptyStrStack);
-        
-        try{
-          System.out.println("Pop: " + emptyStrStack.pop());
-        } catch(IndexOutOfBoundsException e){
-          System.out.println("That stack is empty! You can't pop from it!");
-        } catch(Exception x){
-          System.out.println("Something went wrong :(");
-        }
-        
-        GenericStack<Double> dubStack = new GenericStack<>();
-        dubStack.push(6.7);
-        dubStack.push(19.02);
-        dubStack.push(5.1);
-        
-        System.out.println("\nDouble Stack \n" + dubStack);
-        System.out.println("Peek: " + dubStack.peek());
-        System.out.println("Pop: " + dubStack.pop());
-        System.out.println("Size: " + dubStack.getSize());
     }
     
 }
